@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">宝可梦检索</string>
+    <string name="splash_welcome_title">欢迎来到宝可梦检索</string>
+    <string name="splash_welcome_subtitle">搜索宝可梦种类，浏览不同形态，随时查看能力详情并保留浏览状态。</string>
+    <string name="splash_start_button">开始探索</string>
+
+    <string name="home_title">宝可梦搜索</string>
+    <string name="home_hint_default">输入关键字可快速筛选</string>
+    <string name="home_search_placeholder">按种类名称搜索</string>
+    <string name="home_loading">正在加载宝可梦种类…</string>
+    <string name="home_error_load">暂时无法加载种类列表</string>
+    <string name="home_loading_more">正在加载更多种类</string>
+    <string name="home_error_load_more">下一页加载失败</string>
+    <string name="home_capture_rate">捕获率：%1$s</string>
+    <string name="home_species_pokemon_title">该种类下的宝可梦</string>
+    <string name="home_no_records">暂无宝可梦记录</string>
+    <string name="home_empty_default">暂时没有可展示的种类</string>
+    <string name="home_empty_query">没有匹配“%1$s”的结果</string>
+    <string name="home_empty_hint">可以换个拼写，或清空搜索词查看默认列表。</string>
+
+    <string name="detail_title">宝可梦详情</string>
+    <string name="detail_back">返回</string>
+    <string name="detail_loading">正在加载宝可梦详情…</string>
+    <string name="detail_abilities">技能</string>
+
+    <string name="common_retry">重试</string>
+    <string name="common_clear">清空输入</string>
+</resources>
